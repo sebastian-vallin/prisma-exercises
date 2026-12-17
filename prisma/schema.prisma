@@ -7,4 +7,18 @@ datasource db {
   provider = "postgresql"
 }
 
+
+model Movie {
+  id          Int      @id @default(autoincrement())
+  title       String
+  year        Int
+  genres      Genre[]
+}
+ model Genre {
+  id     Int     @id @default(autoincrement())
+  name   String  @unique
+  movies Movie[]
+ }
+
 // your models go here
+
