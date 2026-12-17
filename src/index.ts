@@ -4,8 +4,7 @@
 // Generate the client with `npx prisma generate`
 // Update the database with with `npx prisma migrate dev`
 // Run the app with `npm run start`
-
-import { input, number, select } from "@inquirer/prompts";
+import { input, select } from "@inquirer/prompts";
 import { PrismaClient } from "./generated/prisma";
 import { PrismaPg } from "@prisma/adapter-pg";
 
